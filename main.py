@@ -1,4 +1,6 @@
 from expense_tracker import Expense, ExpenseTracker
+import utils.transport
+import utils.session
 tracker = ExpenseTracker()
 print("This is your Expense Tracker App.")
 while True:
